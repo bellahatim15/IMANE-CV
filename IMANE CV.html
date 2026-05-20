@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CV - Iman Lichir</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    body{
+      background:#0f172a;
+      font-family:Arial, sans-serif;
+      color:white;
+      padding:40px;
+    }
+
+    .cv{
+      max-width:1000px;
+      margin:auto;
+      background:#111827;
+      border-radius:20px;
+      overflow:hidden;
+      box-shadow:0 0 25px rgba(0,0,0,0.5);
+      display:grid;
+      grid-template-columns:300px 1fr;
+    }
+
+    /* LEFT SIDE */
+    .left{
+      background:#1e293b;
+      padding:30px;
+    }
+
+    .profile{
+      text-align:center;
+      margin-bottom:30px;
+    }
+
+    .profile img{
+      width:130px;
+      height:130px;
+      border-radius:50%;
+      border:4px solid #3b82f6;
+      object-fit:cover;
+      margin-bottom:15px;
+    }
+
+    .profile h1{
+      font-size:28px;
+      margin-bottom:5px;
+    }
+
+    .profile p{
+      color:#94a3b8;
+    }
+
+    .section{
+      margin-top:30px;
+    }
+
+    .section h2{
+      font-size:20px;
+      margin-bottom:15px;
+      color:#60a5fa;
+      border-bottom:2px solid #334155;
+      padding-bottom:5px;
+    }
+
+    .info p{
+      margin-bottom:10px;
+      line-height:1.6;
+      color:#e2e8f0;
+    }
+
+    .skills li{
+      list-style:none;
+      background:#334155;
+      margin-bottom:10px;
+      padding:10px;
+      border-radius:10px;
+    }
+
+    /* RIGHT SIDE */
+    .right{
+      padding:40px;
+    }
+
+    .title{
+      margin-bottom:30px;
+    }
+
+    .title h2{
+      color:#60a5fa;
+      margin-bottom:10px;
+      font-size:26px;
+    }
+
+    .title p{
+      color:#cbd5e1;
+      line-height:1.8;
+    }
+
+    .box{
+      margin-bottom:35px;
+    }
+
+    .box h3{
+      color:#3b82f6;
+      margin-bottom:15px;
+      font-size:22px;
+      border-left:5px solid #3b82f6;
+      padding-left:10px;
+    }
+
+    .item{
+      margin-bottom:20px;
+      background:#1e293b;
+      padding:20px;
+      border-radius:15px;
+    }
+
+    .item h4{
+      margin-bottom:8px;
+      color:#ffffff;
+    }
+
+    .item span{
+      color:#94a3b8;
+      font-size:14px;
+    }
+
+    .item p{
+      margin-top:10px;
+      line-height:1.7;
+      color:#e2e8f0;
+    }
+
+    .languages{
+      display:flex;
+      gap:15px;
+      flex-wrap:wrap;
+    }
+
+    .languages div{
+      background:#334155;
+      padding:12px 18px;
+      border-radius:10px;
+    }
+
+    @media(max-width:850px){
+      .cv{
+        grid-template-columns:1fr;
+      }
+      body{
+        padding:15px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="cv">
+
+    <!-- LEFT -->
+    <div class="left">
+      <div class="profile">
+        <img src="https://i.imgur.com/2DhmtJ4.png" alt="profile">
+        <h1>Iman Lichir</h1>
+        <p>Étudiante ISPITS - Infirmière Polyvalente</p>
+      </div>
+
+      <div class="section">
+        <h2>Contact</h2>
+        <div class="info">
+          <p>📞 06 12 34 56 78</p>
+          <p>📧 iman.lichir@gmail.com</p>
+          <p>📍 Agadir, Maroc</p>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2>Compétences</h2>
+        <ul class="skills">
+          <li>Premiers secours</li>
+          <li>Soins infirmiers de base</li>
+          <li>Word, Excel, PowerPoint</li>
+          <li>Canva</li>
+          <li>Écoute et empathie</li>
+          <li>Gestion du stress</li>
+          <li>Travail en équipe</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h2>Langues</h2>
+        <div class="languages">
+          <div>Arabe</div>
+          <div>Amazighe</div>
+          <div>Français</div>
+          <div>Anglais</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="right">
+      <div class="title">
+        <h2>Profil Professionnel</h2>
+        <p>
+          Étudiante en 1ère année à l'ISPITS Agadir, motivée et sérieuse. 
+          Passionnée par le domaine de la santé, j'aime aider les autres et 
+          travailler en équipe. Je cherche à développer mes compétences 
+          pratiques et théoriques pour devenir une infirmière compétente.
+        </p>
+      </div>
+
+      <div class="box">
+        <h3>Formation</h3>
+
+        <div class="item">
+          <h4>ISPITS Agadir</h4>
+          <span>2024 - Présent</span>
+          <p>
+            1ère année - Option Infirmière Polyvalente. 
+            Cours théoriques et stages pratiques en milieu hospitalier.
+          </p>
+        </div>
+
+        <div class="item">
+          <h4>Baccalauréat Sciences Expérimentales</h4>
+          <span>2024 - Lycée Ibn Zohr, Agadir</span>
+          <p>
+            Mention Assez Bien. Intérêt particulier pour la biologie et la chimie.
+          </p>
+        </div>
+      </div>
+
+      <div class="box">
+        <h3>Expériences & Activités</h3>
+
+        <div class="item">
+          <h4>Stage d'observation</h4>
+          <span>2024</span>
+          <p>
+            Stage au centre de santé local. Observation des soins infirmiers 
+            et participation aux activités de prévention.
+          </p>
+        </div>
+
+        <div class="item">
+          <h4>Bénévolat</h4>
+          <span>2023 - 2024</span>
+          <p>
+            Participation aux campagnes de don du sang et de sensibilisation 
+            à la santé dans la région d'Agadir.
+          </p>
+        </div>
+      </div>
+
+      <div class="box">
+        <h3>Centres d'intérêt</h3>
+        <div class="item">
+          <p>
+            🏥 Santé et bien-être<br>
+            📚 Lecture et psychologie<br>
+            🧘 Yoga et marche<br>
+            🤝 Bénévolat et aide humanitaire
+          </p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>
